@@ -1,0 +1,30 @@
+#post-comment {
+  background: #f8f5ff;
+  padding: 20px 24px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(138, 100, 226, 0.15);
+  margin-top: 24px;
+}
+[data-theme="dark"] #post-comment {
+  background: #2b2538;
+}
+#post-comment {
+  background: #f8f5ff;
+  padding: 20px 24px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(138, 100, 226, 0.15);
+  margin-top: 24px;
+}
+[data-theme="dark"] #post-comment {
+  background: #2b2538;
+}
+
+/* 修改评论按钮颜色 */
+.gsc-comment-btn {
+  background-color: #8a64e2 !important;
+  border-color: #8a64e2 !important;
+  color: white !important;
+}
+.gsc-comment-btn:hover {
+  background-color: #7049d0 !important;
+}
